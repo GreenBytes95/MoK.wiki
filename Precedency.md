@@ -8,11 +8,11 @@
 
 **Параметры**
 
-Precedency.l - Константа профиля
+- ![#f03c15] Precedency.l - Константа профиля
 
 **#Profile0** - (Профиль по умолчанию). Шаг приоритета: **DeviceHID**, **Клавиатура PS/2**, **Windows 10 (API)**, **Windows 7 (APIEx)**.
 
-![#f03c15]**#Profile1** - Шаг приоритета: **DeviceHID**, **Клавиатура PS/2**, **Мышь PS/2**, **Windows 10 (API)**, **Windows 7 (APIEx)**.
+**#Profile1** - Шаг приоритета: **DeviceHID**, **Клавиатура PS/2**, **Мышь PS/2**, **Windows 10 (API)**, **Windows 7 (APIEx)**.
 
 **#Profile2** - Шаг приоритета: **DeviceHID**, **Windows 10 (API)**, **Клавиатура PS/2**, **Мышь PS/2**, **Windows 7 (APIEx)**.
 
